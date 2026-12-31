@@ -8,7 +8,7 @@
   'use strict';
 
   const hasFinePointer = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
-  const reducedMotionQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
+  const isExplicitReduced = () => document.documentElement.dataset.motion === 'reduced';
 
   // =========================================================================
   // 1. Warm Scroll Progress Bar
@@ -115,13 +115,12 @@
     };
 
     const syncLoopState = () => {
-      const shouldRun =
-        isHeroVisible && !document.hidden && !reducedMotionQuery.matches;
+      const shouldRun = isHeroVisible && !document.hidden && !isExplicitReduced();
       if (shouldRun && rafId === null) {
         rafId = requestAnimationFrame(tickEmbers);
       } else if (!shouldRun) {
         stopLoop();
-        if (reducedMotionQuery.matches) {
+        if (isExplicitReduced()) {
           ctx.clearRect(0, 0, w, h);
         }
       }
@@ -138,9 +137,6 @@
     }
 
     document.addEventListener('visibilitychange', syncLoopState);
-    if (typeof reducedMotionQuery.addEventListener === 'function') {
-      reducedMotionQuery.addEventListener('change', syncLoopState);
-    }
     syncLoopState();
   }
 
@@ -175,113 +171,149 @@
   // 4. GSAP + ScrollTrigger Choreography (matchMedia & reduced-motion safe)
   // =========================================================================
   const initGsap = () => {
-    if (typeof window.gsap === 'undefined') return;
+    if (typeof window.gsap === 'undefined' || isExplicitReduced()) return;
     const gsap = window.gsap;
     if (window.ScrollTrigger) gsap.registerPlugin(window.ScrollTrigger);
 
-    const mm = gsap.matchMedia();
+    // Hero entrance timeline
+    const tl = gsap.timeline({ defaults: { ease: 'power3.out', clearProps: 'transform' } });
+    tl.from('.hero-badge', { y: 16, opacity: 0, duration: 0.5 })
+      .from('.hero-title', { y: 24, opacity: 0, duration: 0.68 }, '-=0.3')
+      .from('.hero-subtitle', { y: 18, opacity: 0, duration: 0.56 }, '-=0.4')
+      .from('.hero-ctas .btn', { y: 16, opacity: 0, stagger: 0.09, duration: 0.48 }, '-=0.32')
+      .from('.hero-meta-item', { y: 16, opacity: 0, stagger: 0.08, duration: 0.46 }, '-=0.26');
 
-    mm.add('(prefers-reduced-motion: no-preference)', () => {
-      // Hero entrance timeline
-      const tl = gsap.timeline({ defaults: { ease: 'power3.out', clearProps: 'transform' } });
-      tl.from('.hero-badge', { y: 16, opacity: 0, duration: 0.5 })
-        .from('.hero-title', { y: 24, opacity: 0, duration: 0.68 }, '-=0.3')
-        .from('.hero-subtitle', { y: 18, opacity: 0, duration: 0.56 }, '-=0.4')
-        .from('.hero-ctas .btn', { y: 16, opacity: 0, stagger: 0.09, duration: 0.48 }, '-=0.32')
-        .from('.hero-meta-item', { y: 16, opacity: 0, stagger: 0.08, duration: 0.46 }, '-=0.26');
+    if (!window.ScrollTrigger) return;
 
-      if (!window.ScrollTrigger) return;
+    gsap.from('.benefit-card', {
+      y: 28,
+      scale: 0.97,
+      opacity: 0,
+      stagger: 0.1,
+      duration: 0.62,
+      ease: 'power3.out',
+      clearProps: 'transform',
+      scrollTrigger: { trigger: '.benefits-grid', start: 'top 88%', once: true }
+    });
 
-      gsap.from('.benefit-card', {
-        y: 28,
-        scale: 0.97,
-        opacity: 0,
-        stagger: 0.1,
-        duration: 0.62,
-        ease: 'power3.out',
-        clearProps: 'transform',
-        scrollTrigger: { trigger: '.benefits-grid', start: 'top 88%', once: true }
-      });
+    gsap.from('#menu .section-eyebrow, #menu .section-title, #menu .section-lead, #menu .tablist', {
+      y: 20,
+      opacity: 0,
+      stagger: 0.08,
+      duration: 0.55,
+      ease: 'power2.out',
+      clearProps: 'transform',
+      scrollTrigger: { trigger: '#menu', start: 'top 86%', once: true }
+    });
 
-      gsap.from('#menu .section-eyebrow, #menu .section-title, #menu .section-lead', {
-        y: 20,
-        opacity: 0,
-        stagger: 0.08,
-        duration: 0.55,
-        ease: 'power2.out',
-        clearProps: 'transform',
-        scrollTrigger: { trigger: '#menu', start: 'top 86%', once: true }
-      });
+    gsap.from('#pizzas-grid .menu-card', {
+      y: 26,
+      opacity: 0,
+      stagger: 0.05,
+      duration: 0.52,
+      ease: 'power3.out',
+      clearProps: 'transform',
+      scrollTrigger: { trigger: '#pizzas-grid', start: 'top 88%', once: true }
+    });
 
-      gsap.from('#pizzas-grid .menu-card', {
-        y: 24,
-        opacity: 0,
-        stagger: 0.05,
-        duration: 0.5,
-        ease: 'power3.out',
-        clearProps: 'transform',
-        scrollTrigger: { trigger: '#pizzas-grid', start: 'top 88%', once: true }
-      });
+    gsap.from('.cross-sell-banner', {
+      y: 18,
+      opacity: 0,
+      duration: 0.5,
+      ease: 'power2.out',
+      clearProps: 'transform',
+      scrollTrigger: { trigger: '.cross-sell-banner', start: 'top 90%', once: true }
+    });
 
-      // Animate cards on tab switch + refresh ScrollTrigger
-      document.querySelectorAll('.tab-btn').forEach((btn) => {
-        btn.addEventListener('click', () => {
-          const targetPanel = btn.dataset.tab === 'empanadas' ? '#empanadas-grid' : '#pizzas-grid';
-          requestAnimationFrame(() => {
-            gsap.fromTo(
-              `${targetPanel} .menu-card`,
-              { y: 16, opacity: 0 },
-              {
-                y: 0,
-                opacity: 1,
-                stagger: 0.05,
-                duration: 0.38,
-                ease: 'power2.out',
-                clearProps: 'transform',
-                overwrite: true
-              }
-            );
-            setTimeout(() => window.ScrollTrigger && window.ScrollTrigger.refresh(), 120);
-          });
+    // Animate cards on tab switch & cooking mode switch + refresh ScrollTrigger
+    document.querySelectorAll('.tab-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const targetPanel = btn.dataset.tab === 'empanadas' ? '#empanadas-grid' : '#pizzas-grid';
+        requestAnimationFrame(() => {
+          gsap.fromTo(
+            `${targetPanel} .menu-card`,
+            { y: 18, scale: 0.98, opacity: 0 },
+            {
+              y: 0,
+              scale: 1,
+              opacity: 1,
+              stagger: 0.05,
+              duration: 0.4,
+              ease: 'power2.out',
+              clearProps: 'transform',
+              overwrite: true
+            }
+          );
+          setTimeout(() => window.ScrollTrigger && window.ScrollTrigger.refresh(), 120);
         });
-      });
-
-      gsap.from('.step-item', {
-        x: -22,
-        opacity: 0,
-        stagger: 0.12,
-        duration: 0.6,
-        ease: 'power3.out',
-        clearProps: 'transform',
-        scrollTrigger: { trigger: '.steps-list', start: 'top 86%', once: true }
-      });
-
-      gsap.from('.oven-frame', {
-        y: 24,
-        scale: 0.97,
-        opacity: 0,
-        duration: 0.7,
-        ease: 'power3.out',
-        clearProps: 'transform',
-        scrollTrigger: { trigger: '.how-visual', start: 'top 86%', once: true }
-      });
-
-      gsap.from('.location-card, .map-card', {
-        y: 24,
-        opacity: 0,
-        stagger: 0.12,
-        duration: 0.66,
-        ease: 'power3.out',
-        clearProps: 'transform',
-        scrollTrigger: { trigger: '.location-grid', start: 'top 86%', once: true }
       });
     });
 
-    // Subtle oven parallax on desktop viewports only
-    mm.add('(prefers-reduced-motion: no-preference) and (min-width: 900px)', () => {
-      if (!window.ScrollTrigger) return;
+    document.querySelectorAll('.cooking-option').forEach((opt) => {
+      opt.addEventListener('click', () => {
+        requestAnimationFrame(() => {
+          gsap.fromTo(
+            '#empanadas-grid .menu-card',
+            { y: 10, opacity: 0.45 },
+            { y: 0, opacity: 1, stagger: 0.05, duration: 0.3, ease: 'power2.out', clearProps: 'transform', overwrite: true }
+          );
+        });
+      });
+    });
+
+    gsap.from('#como-pedir .section-eyebrow, #como-pedir .section-title, #como-pedir .section-lead', {
+      y: 18,
+      opacity: 0,
+      stagger: 0.08,
+      duration: 0.52,
+      ease: 'power2.out',
+      clearProps: 'transform',
+      scrollTrigger: { trigger: '#como-pedir', start: 'top 86%', once: true }
+    });
+
+    gsap.from('.step-item', {
+      x: -24,
+      opacity: 0,
+      stagger: 0.12,
+      duration: 0.6,
+      ease: 'power3.out',
+      clearProps: 'transform',
+      scrollTrigger: { trigger: '.steps-list', start: 'top 86%', once: true }
+    });
+
+    gsap.from('.oven-frame', {
+      y: 26,
+      scale: 0.96,
+      opacity: 0,
+      duration: 0.72,
+      ease: 'power3.out',
+      clearProps: 'transform',
+      scrollTrigger: { trigger: '.how-visual', start: 'top 86%', once: true }
+    });
+
+    gsap.from('#ubicacion .section-eyebrow, #ubicacion .section-title, #ubicacion .section-lead', {
+      y: 18,
+      opacity: 0,
+      stagger: 0.08,
+      duration: 0.52,
+      ease: 'power2.out',
+      clearProps: 'transform',
+      scrollTrigger: { trigger: '#ubicacion', start: 'top 86%', once: true }
+    });
+
+    gsap.from('.location-card, .map-card', {
+      y: 26,
+      opacity: 0,
+      stagger: 0.12,
+      duration: 0.66,
+      ease: 'power3.out',
+      clearProps: 'transform',
+      scrollTrigger: { trigger: '.location-grid', start: 'top 86%', once: true }
+    });
+
+    if (window.innerWidth >= 900) {
       gsap.to('.oven-frame', {
-        y: -14,
+        y: -16,
         ease: 'none',
         scrollTrigger: {
           trigger: '#como-pedir',
@@ -290,7 +322,7 @@
           scrub: 1
         }
       });
-    });
+    }
   };
 
   initGsap();
@@ -382,7 +414,7 @@
     }, { passive: true });
     syncScrollTop();
     scrollTopBtn.addEventListener('click', () => {
-      window.scrollTo({ top: 0, behavior: reducedMotionQuery.matches ? 'auto' : 'smooth' });
+      window.scrollTo({ top: 0, behavior: isExplicitReduced() ? 'auto' : 'smooth' });
     });
   }
 })();

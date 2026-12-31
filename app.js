@@ -339,7 +339,7 @@
    * ESTADO DE LA APLICACIÓN
    */
   const prefersReducedMotion = () =>
-    window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    document.documentElement.dataset.motion === 'reduced';
 
   let selectedCooking = 'Al horno';
   let cart = loadCart();
