@@ -1,0 +1,1153 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pizza Batz | Pizza a la Piedra en Lomas de Zamora</title>
+  <meta name="description" content="Pizza a la piedra crocante y empanadas al horno o fritas en Lomas de Zamora. Delivery sin cargo. Jueves a domingos desde las 20 hs. Pedí por WhatsApp.">
+  <meta name="theme-color" content="#1A1A1A">
+
+  <!-- Open Graph & Twitter -->
+  <meta property="og:title" content="Pizza Batz | Pizza a la Piedra en Lomas de Zamora">
+  <meta property="og:description" content="Masa finita y crocante, pizzas a la piedra, mixtas de 2 mitades y empanadas artesanales. Delivery sin cargo en Lomas de Zamora de jueves a domingos desde las 20 hs.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_AR">
+  <meta property="og:site_name" content="Pizza Batz">
+  <meta property="og:image" content="./assets/hero-pizza.jpg">
+  <meta property="og:image:alt" content="Pizza a la piedra recién salida del horno con masa crocante y muzzarella fundida en Pizza Batz">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Pizza Batz | Pizza a la Piedra en Lomas de Zamora">
+  <meta name="twitter:description" content="Pizzas a la piedra y empanadas fritas o al horno con delivery sin cargo en Lomas de Zamora.">
+  <meta name="twitter:image" content="./assets/hero-pizza.jpg">
+
+  <!-- Inline SVG Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23FAF7F2' stroke='%231A1A1A' stroke-width='3'/%3E%3Ccircle cx='32' cy='32' r='24' fill='none' stroke='%23D32F2F' stroke-width='1.5'/%3E%3Cpath d='M32 13L49 46H15Z' fill='%23E68A00' stroke='%231A1A1A' stroke-width='2' stroke-linejoin='round'/%3E%3Ccircle cx='32' cy='31' r='4' fill='%23D32F2F'/%3E%3Ccircle cx='25' cy='40' r='3.5' fill='%23D32F2F'/%3E%3Ccircle cx='39' cy='40' r='3.5' fill='%232E7D32'/%3E%3C/svg%3E">
+
+  <!-- Preload LCP Hero Image -->
+  <link rel="preload" as="image" href="./assets/hero-pizza.jpg" fetchpriority="high">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Fraunces:ital,opsz,wght@1,9..144,700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="motion.css">
+
+  <!-- Schema.org JSON-LD: Restaurant + Menu -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "Pizza Batz",
+    "description": "Pizzería artesanal a la piedra en Lomas de Zamora. Pizzas crocantes, mixtas de 2 mitades y empanadas al horno o fritas con delivery sin cargo.",
+    "servesCuisine": ["Pizza a la piedra", "Empanadas argentinas"],
+    "priceRange": "$$",
+    "image": "./assets/hero-pizza.jpg",
+    "sameAs": [
+      "https://instagram.com/pizzabatz"
+    ],
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Martín Rodríguez 2720",
+      "addressLocality": "Lomas de Zamora",
+      "addressRegion": "Buenos Aires",
+      "addressCountry": "AR"
+    },
+    "areaServed": {
+      "@type": "City",
+      "name": "Lomas de Zamora"
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Thursday", "Friday", "Saturday", "Sunday"],
+        "opens": "20:00",
+        "closes": "00:00"
+      }
+    ],
+    "hasMenu": {
+      "@type": "Menu",
+      "name": "Carta Pizza Batz",
+      "hasMenuSection": [
+        {
+          "@type": "MenuSection",
+          "name": "Pizzas a la Piedra",
+          "hasMenuItem": [
+            {
+              "@type": "MenuItem",
+              "name": "Muzzarella",
+              "description": "Salsa de tomate casera, abundante muzzarella derretida, orégano y aceitunas verdes.",
+              "offers": { "@type": "Offer", "price": "14000", "priceCurrency": "ARS" }
+            },
+            {
+              "@type": "MenuItem",
+              "name": "Muzza y Huevo",
+              "description": "Salsa de tomate, muzzarella fundida a la piedra y huevo duro picado con orégano.",
+              "offers": { "@type": "Offer", "price": "16000", "priceCurrency": "ARS" }
+            },
+            {
+              "@type": "MenuItem",
+              "name": "Fugazza",
+              "description": "Cebolla blanca bien dorada a la piedra, muzzarella y un toque de pimienta negra.",
+              "offers": { "@type": "Offer", "price": "16000", "priceCurrency": "ARS" }
+            },
+            {
+              "@type": "MenuItem",
+              "name": "Jamón",
+              "description": "Salsa de tomate, muzzarella y generosas fetas de jamón cocido natural.",
+              "offers": { "@type": "Offer", "price": "17000", "priceCurrency": "ARS" }
+            },
+            {
+              "@type": "MenuItem",
+              "name": "Napolitana",
+              "description": "Salsa de tomate, muzzarella, rodajas de tomate fresco, ajo picado y provenzal.",
+              "offers": { "@type": "Offer", "price": "17000", "priceCurrency": "ARS" }
+            },
+            {
+              "@type": "MenuItem",
+              "name": "Calabresa",
+              "description": "Salsa de tomate, muzzarella y rodajas de longaniza calabresa bien sabrosa.",
+              "offers": { "@type": "Offer", "price": "17000", "priceCurrency": "ARS" }
+            },
+            {
+              "@type": "MenuItem",
+              "name": "Jamón y Morrón",
+              "description": "Salsa de tomate, muzzarella, jamón cocido, tiras de morrón asado y aceitunas verdes.",
+              "offers": { "@type": "Offer", "price": "18000", "priceCurrency": "ARS" }
+            },
+            {
+              "@type": "MenuItem",
+              "name": "Napolitana 2.0",
+              "description": "Salsa de tomate, muzzarella, tomates cherry, queso parmesano gratinado y albahaca fresca.",
+              "offers": { "@type": "Offer", "price": "18000", "priceCurrency": "ARS" }
+            },
+            {
+              "@type": "MenuItem",
+              "name": "Cuatro Quesos",
+              "description": "Combinación intensa de muzzarella, roquefort, parmesano y provolone fundidos a la piedra.",
+              "offers": { "@type": "Offer", "price": "20000", "priceCurrency": "ARS" }
+            },
+            {
+              "@type": "MenuItem",
+              "name": "Mixtas (2 Mitades)",
+              "description": "Elegí dos mitades a gusto de nuestra carta a la piedra.",
+              "offers": { "@type": "Offer", "price": "20000", "priceCurrency": "ARS" }
+            }
+          ]
+        },
+        {
+          "@type": "MenuSection",
+          "name": "Empanadas (Al horno o Fritas)",
+          "hasMenuItem": [
+            {
+              "@type": "MenuItem",
+              "name": "Docena de Empanadas",
+              "description": "12 empanadas artesanales con repulgue a mano, al horno o fritas.",
+              "offers": { "@type": "Offer", "price": "30000", "priceCurrency": "ARS" }
+            },
+            {
+              "@type": "MenuItem",
+              "name": "Media Docena de Empanadas",
+              "description": "6 empanadas artesanales al horno o fritas ideales para compartir.",
+              "offers": { "@type": "Offer", "price": "16000", "priceCurrency": "ARS" }
+            },
+            {
+              "@type": "MenuItem",
+              "name": "Empanada por Unidad",
+              "description": "Empanada artesanal al horno o frita por unidad.",
+              "offers": { "@type": "Offer", "price": "3000", "priceCurrency": "ARS" }
+            }
+          ]
+        }
+      ]
+    }
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#menu">Saltar al menú</a>
+
+  <!-- SVG Symbol Definitions -->
+  <svg xmlns="http://www.w3.org/2000/svg" class="svg-defs" aria-hidden="true">
+    <defs>
+      <!-- Pizza Batz Circular Emblem Logo inspired by @pizzabatz -->
+      <symbol id="logo-pizzabatz" viewBox="0 0 120 120">
+        <circle cx="60" cy="60" r="57" fill="#FAF7F2" stroke="#2A201A" stroke-width="3.5"/>
+        <circle cx="60" cy="60" r="50.5" fill="none" stroke="#C8B69E" stroke-width="2" stroke-dasharray="1.5 2"/>
+        <!-- Ripe Tomato -->
+        <circle cx="51" cy="46" r="19" fill="#D32F2F" stroke="#2A201A" stroke-width="2.2"/>
+        <ellipse cx="44" cy="40" rx="5" ry="3" transform="rotate(-25 44 40)" fill="#FF7961" opacity="0.55"/>
+        <!-- Basil Stem & Leaves -->
+        <path d="M51 28 C48 21, 41 20, 38 24 C43 27, 47 28, 51 29 Z" fill="#2E7D32" stroke="#2A201A" stroke-width="1.5" stroke-linejoin="round"/>
+        <path d="M51 28 C53 19, 60 17, 63 22 C58 26, 55 27, 51 29 Z" fill="#2E7D32" stroke="#2A201A" stroke-width="1.5" stroke-linejoin="round"/>
+        <path d="M51 28 C50 22, 51 17, 51 14" stroke="#2E7D32" stroke-width="2.4" stroke-linecap="round"/>
+        <!-- Crispy Pizza Slice -->
+        <path d="M54 57 L79 27 C86 33, 90 42, 88 53 Z" fill="#F4C553" stroke="#2A201A" stroke-width="2.2" stroke-linejoin="round"/>
+        <path d="M77 25 C85 31, 91 41, 89 53" fill="none" stroke="#C87D32" stroke-width="5.5" stroke-linecap="round"/>
+        <circle cx="71" cy="44" r="3.4" fill="#D32F2F"/>
+        <circle cx="78" cy="48" r="2.7" fill="#2E7D32"/>
+        <circle cx="66" cy="51" r="2.6" fill="#D32F2F"/>
+        <!-- Ribbon Banner -->
+        <rect x="10" y="51" width="100" height="24" rx="5" fill="#FAF7F2" stroke="#2A201A" stroke-width="2.4"/>
+        <text x="60" y="68" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-style="italic" font-weight="700" font-size="18.5" fill="#6D1B1B" letter-spacing="-0.3">PizzaBatz</text>
+        <!-- Bottom Basil Sprig -->
+        <path d="M47 84 C52 79, 57 81, 60 87 C63 81, 68 79, 73 84 C68 89, 63 90, 60 88 C57 90, 52 89, 47 84 Z" fill="#2E7D32"/>
+        <text x="60" y="99" text-anchor="middle" font-family="DM Sans, sans-serif" font-weight="700" font-size="7.6" fill="#2A201A" letter-spacing="0.9">PIZZA A LA PIEDRA</text>
+      </symbol>
+
+      <symbol id="icon-whatsapp" viewBox="0 0 24 24">
+        <path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2Zm5.82 14.01c-.25.7-1.44 1.33-2 1.41-.51.08-1.15.11-1.86-.12-.43-.14-.98-.32-1.69-.63-2.97-1.28-4.91-4.29-5.06-4.49-.15-.2-1.21-1.61-1.21-3.07 0-1.46.77-2.18 1.04-2.48.27-.3.59-.37.79-.37.2 0 .4 0 .57.01.18.01.43-.07.67.51.25.6.84 2.06.92 2.21.07.15.12.33.02.53-.1.2-.15.32-.3.5-.15.17-.31.39-.45.52-.15.15-.3.31-.13.61.17.3.77 1.27 1.65 2.06 1.14 1.01 2.09 1.33 2.39 1.48.3.15.47.12.64-.07.17-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.97.3.15.5.22.57.35.07.12.07.72-.18 1.42Z"/>
+      </symbol>
+
+      <symbol id="icon-cart" viewBox="0 0 24 24">
+        <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 6h15l-1.5 8.5a2 2 0 0 1-2 1.5H9.2a2 2 0 0 1-2-1.6L5.3 4.5A1.5 1.5 0 0 0 3.8 3H2.5M9.5 20.5a1 1 0 1 0 0-2 1 1 0 0 0 0 2Zm8 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2Z"/>
+      </symbol>
+
+      <symbol id="icon-instagram" viewBox="0 0 24 24">
+        <rect x="2.5" y="2.5" width="19" height="19" rx="5" fill="none" stroke="currentColor" stroke-width="2"/>
+        <circle cx="12" cy="12" r="4.5" fill="none" stroke="currentColor" stroke-width="2"/>
+        <circle cx="17.5" cy="6.5" r="1.2" fill="currentColor"/>
+      </symbol>
+
+      <symbol id="icon-pin" viewBox="0 0 24 24">
+        <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 1 1 13 0c0 5.4-6.5 11-6.5 11Z"/>
+        <circle cx="12" cy="10" r="2.4" fill="none" stroke="currentColor" stroke-width="2"/>
+      </symbol>
+
+      <symbol id="icon-clock" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="2"/>
+        <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 7v5.5l3.5 2"/>
+      </symbol>
+
+      <symbol id="icon-delivery" viewBox="0 0 24 24">
+        <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 17a2.5 2.5 0 1 0 5 0 2.5 2.5 0 0 0-5 0Zm10.5 0a2.5 2.5 0 1 0 5 0 2.5 2.5 0 0 0-5 0ZM10 17h5.5M5 17H3.5a1 1 0 0 1-1-1v-2.5a3 3 0 0 1 3-3H11l2-4.5h3.5l2 4.5h1a2 2 0 0 1 2 2V16a1 1 0 0 1-1 1M7.5 10.5V7h3"/>
+      </symbol>
+
+      <symbol id="icon-stone-oven" viewBox="0 0 24 24">
+        <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M3 19.5h18M4.5 19.5V12a7.5 7.5 0 0 1 15 0v7.5M8.5 19.5V14a3.5 3.5 0 0 1 7 0v5.5M12 15.5c.9 1 1.2 1.8.8 2.6-.3.6-1.3.6-1.6 0-.4-.8-.1-1.6.8-2.6Z"/>
+      </symbol>
+
+      <symbol id="icon-flame" viewBox="0 0 24 24">
+        <path fill="currentColor" d="M12.6 2.3c.3 2.5-1.1 4.1-2.2 5.4-1.2 1.4-2.4 2.8-2.4 5.1 0 2.6 2 4.8 4.6 4.8 2.9 0 5-2.3 5-5.3 0-2.5-1.4-4.7-2.7-6.2-.2 1.3-.9 2.3-1.9 2.8.7-2.2.8-4.7-.4-6.6Zm-.6 17.7c-4.3 0-7.5-3.3-7.5-7.6 0-3.7 2.2-6.1 4-8.1.9-1 1.7-1.9 2.1-3.1.2-.5.8-.7 1.3-.4 2.4 1.5 3.5 4.2 3.1 6.7.7-.6 1.2-1.4 1.4-2.5.1-.6.8-.9 1.3-.5 2.1 1.8 3.8 4.8 3.8 8 0 4.3-3.4 7.5-7.5 7.5h-2Z"/>
+      </symbol>
+
+      <symbol id="icon-oven" viewBox="0 0 24 24">
+        <rect x="3" y="4" width="18" height="16" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/>
+        <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M3 9h18M7 6.5h.01M10.5 6.5h.01M14 6.5h3"/>
+        <rect x="6.5" y="12" width="11" height="5" rx="1" fill="none" stroke="currentColor" stroke-width="1.8"/>
+      </symbol>
+
+      <symbol id="icon-fry" viewBox="0 0 24 24">
+        <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M3 13h13a1 1 0 0 1 1 1v1a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4v-1a1 1 0 0 1 0-1Zm14 1 4-2M7 9.5c0-1.1 1-1.6 1-2.8M11 9c0-1.2 1-1.8 1-3M14.5 9.5c0-1 .8-1.5.8-2.5"/>
+      </symbol>
+
+      <symbol id="icon-swap" viewBox="0 0 24 24">
+        <path fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" d="M7 7h11m0 0-3-3m3 3-3 3M17 17H6m0 0 3-3m-3 3 3 3"/>
+      </symbol>
+
+      <symbol id="icon-half-pizza" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="2"/>
+        <path fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="2.5 2" d="M12 2.5v19"/>
+        <circle cx="8" cy="9.5" r="1.4" fill="currentColor"/>
+        <circle cx="8.5" cy="14.8" r="1.2" fill="currentColor"/>
+        <circle cx="16" cy="10" r="1.2" fill="currentColor"/>
+        <circle cx="15.5" cy="15" r="1.5" fill="currentColor"/>
+      </symbol>
+
+      <symbol id="icon-store" viewBox="0 0 24 24">
+        <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M4 10v9a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-9M3 10l1.6-5.2A1 1 0 0 1 5.6 4h12.8a1 1 0 0 1 1 .8L21 10a2.6 2.6 0 0 1-5.2 0 2.6 2.6 0 0 1-5.2 0A2.6 2.6 0 0 1 5.4 10 2.6 2.6 0 0 1 3 10Zm6 10v-5h6v5"/>
+      </symbol>
+
+      <symbol id="icon-copy" viewBox="0 0 24 24">
+        <rect x="9" y="9" width="11" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="2"/>
+        <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+      </symbol>
+    </defs>
+  </svg>
+
+  <!-- 1. NAVBAR FIJA -->
+  <header class="site-header" id="site-header">
+    <div class="pizza-scroll-progress" aria-hidden="true"></div>
+    <div class="container header-inner">
+      <a href="#inicio" class="brand" aria-label="Pizza Batz — Ir al inicio">
+        <svg class="brand-logo" width="46" height="46" aria-hidden="true">
+          <use href="#logo-pizzabatz"></use>
+        </svg>
+        <div class="brand-text">
+          <span class="brand-name">Pizza Batz</span>
+          <span class="brand-tagline">Pizza a la Piedra</span>
+        </div>
+      </a>
+
+      <nav class="main-nav" aria-label="Navegación principal">
+        <a href="#menu" class="nav-link">Menú</a>
+        <a href="#como-pedir" class="nav-link">Cómo Pedir</a>
+        <a href="#ubicacion" class="nav-link">Ubicación</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="btn btn-primary btn-header-order" id="header-order-btn" aria-label="Pedir ahora o abrir carrito">
+          <svg width="18" height="18" aria-hidden="true"><use href="#icon-cart"></use></svg>
+          <span>Pedir ahora</span>
+          <span class="cart-badge" id="header-cart-count" hidden>0</span>
+        </button>
+
+        <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="mobile-nav" aria-label="Abrir menú de navegación">
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Navegación móvil desplegable animada -->
+    <div class="mobile-nav" id="mobile-nav" aria-hidden="true" inert>
+      <div class="container mobile-nav-inner">
+        <a href="#menu" class="mobile-nav-link">Menú de Pizzas y Empanadas</a>
+        <a href="#como-pedir" class="mobile-nav-link">Cómo Pedir</a>
+        <a href="#ubicacion" class="mobile-nav-link">Ubicación y Horarios</a>
+        <a href="https://instagram.com/pizzabatz" target="_blank" rel="noopener noreferrer" class="mobile-nav-link mobile-nav-ig">
+          <svg width="18" height="18" aria-hidden="true"><use href="#icon-instagram"></use></svg>
+          <span>@pizzabatz en Instagram</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 2. HERO SECTION -->
+    <section id="inicio" class="hero" aria-labelledby="hero-title">
+      <div class="hero-media" aria-hidden="true">
+        <img
+          src="assets/hero-pizza.jpg"
+          alt="Pizza a la piedra recién salida del horno con masa crocante, muzzarella fundida y albahaca fresca"
+          class="hero-img"
+          fetchpriority="high"
+          width="1344"
+          height="756"
+        >
+        <div class="hero-scrim"></div>
+        <canvas id="ember-canvas" class="ember-canvas" aria-hidden="true"></canvas>
+      </div>
+
+      <div class="container hero-content">
+        <div class="hero-badge" id="live-oven-badge">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          <span id="live-oven-status">Delivery sin cargo · Lomas de Zamora</span>
+        </div>
+
+        <h1 id="hero-title" class="hero-title">
+          Auténtica Pizza a la Piedra en <span class="text-highlight">Lomas de Zamora</span>
+        </h1>
+
+        <p class="hero-subtitle">
+          Masa finita, piso bien crocante e ingredientes frescos hechos en el momento. Pedí directo por WhatsApp con delivery sin cargo.
+        </p>
+
+        <div class="hero-ctas">
+          <a href="#menu" class="btn btn-primary btn-lg">
+            <span>Ver el Menú</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+          </a>
+          <a href="#" class="btn btn-whatsapp-outline btn-lg js-direct-wa" target="_blank" rel="noopener noreferrer">
+            <svg width="20" height="20" aria-hidden="true"><use href="#icon-whatsapp"></use></svg>
+            <span>Pedir por WhatsApp</span>
+          </a>
+        </div>
+
+        <dl class="hero-meta">
+          <div class="hero-meta-item">
+            <dt>Dirección</dt>
+            <dd>Martín Rodríguez 2720</dd>
+          </div>
+          <div class="hero-meta-item">
+            <dt>Horarios</dt>
+            <dd>Jue a Dom · 20:00 hs</dd>
+          </div>
+          <div class="hero-meta-item">
+            <dt>Envío</dt>
+            <dd>Sin cargo en Lomas</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- CINTA ARTESANAL CONTINUA -->
+    <div class="pizza-marquee" aria-hidden="true">
+      <div class="pizza-marquee-track">
+        <div class="pizza-marquee-group">
+          <span>Pizza a la Piedra</span><span class="pizza-marquee-dot">✦</span>
+          <span>Masa Finita y Crocante</span><span class="pizza-marquee-dot">✦</span>
+          <span>Armá tu Mixta en 2 Mitades</span><span class="pizza-marquee-dot">✦</span>
+          <span>Empanadas Fritas o al Horno</span><span class="pizza-marquee-dot">✦</span>
+          <span>Delivery Sin Cargo en Lomas</span><span class="pizza-marquee-dot">✦</span>
+          <span>Jueves a Domingos desde las 20 hs</span><span class="pizza-marquee-dot">✦</span>
+        </div>
+        <div class="pizza-marquee-group">
+          <span>Pizza a la Piedra</span><span class="pizza-marquee-dot">✦</span>
+          <span>Masa Finita y Crocante</span><span class="pizza-marquee-dot">✦</span>
+          <span>Armá tu Mixta en 2 Mitades</span><span class="pizza-marquee-dot">✦</span>
+          <span>Empanadas Fritas o al Horno</span><span class="pizza-marquee-dot">✦</span>
+          <span>Delivery Sin Cargo en Lomas</span><span class="pizza-marquee-dot">✦</span>
+          <span>Jueves a Domingos desde las 20 hs</span><span class="pizza-marquee-dot">✦</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 3. BANNER DE BENEFICIOS -->
+    <section class="benefits" aria-labelledby="benefits-heading">
+      <div class="container">
+        <h2 id="benefits-heading" class="visually-hidden">Por qué pedir en Pizza Batz</h2>
+        <ul class="benefits-grid">
+          <li class="benefit-card">
+            <div class="benefit-icon benefit-icon--red" aria-hidden="true">
+              <svg width="26" height="26"><use href="#icon-stone-oven"></use></svg>
+            </div>
+            <div>
+              <h3 class="benefit-title">Pizza a la piedra de verdad</h3>
+              <p class="benefit-desc">Estirada a mano y horneada sobre piedra en el momento: piso crocante, borde dorado y muzzarella bien fundida.</p>
+            </div>
+          </li>
+
+          <li class="benefit-card">
+            <div class="benefit-icon benefit-icon--green" aria-hidden="true">
+              <svg width="26" height="26"><use href="#icon-delivery"></use></svg>
+            </div>
+            <div>
+              <h3 class="benefit-title">Delivery sin cargo en Lomas</h3>
+              <p class="benefit-desc">Sin recargos ni comisiones de apps. Te la llevamos calentita sin costo de envío o pasás a retirarla por el local.</p>
+            </div>
+          </li>
+
+          <li class="benefit-card">
+            <div class="benefit-icon benefit-icon--charcoal" aria-hidden="true">
+              <svg width="26" height="26"><use href="#icon-clock"></use></svg>
+            </div>
+            <div>
+              <h3 class="benefit-title">Jueves a Domingos desde las 20 hs</h3>
+              <p class="benefit-desc">Prendemos el horno cada noche del finde en Martín Rodríguez 2720 para salvarte la cena con familia o amigos.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 4. MENÚ INTERACTIVO CON CARRITO PARA WHATSAPP -->
+    <section id="menu" class="menu-section" aria-labelledby="menu-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Carta de la Noche</span>
+          <h2 id="menu-heading" class="section-title">Elegí tus favoritas y armá tu pedido</h2>
+          <p class="section-lead">Sumá pizzas a la piedra, combiná dos mitades o elegí empanadas fritas o al horno. Todo sale listo para WhatsApp.</p>
+        </div>
+
+        <!-- Tabs accesibles siguiendo Modern Web Guidance -->
+        <div class="menu-tabs">
+          <div class="tablist-wrap">
+            <div class="tablist" role="tablist" focusgroup="tablist nomemory" aria-label="Categorías del menú">
+              <button
+                type="button"
+                role="tab"
+                id="tab-pizzas"
+                class="tab-btn"
+                aria-selected="true"
+                focusgroupstart
+                data-tab="pizzas"
+              >
+                <span class="tab-label">Pizzas a la Piedra</span>
+                <span class="tab-count">10</span>
+              </button>
+              <button
+                type="button"
+                role="tab"
+                id="tab-empanadas"
+                class="tab-btn"
+                aria-selected="false"
+                data-tab="empanadas"
+              >
+                <span class="tab-label">Empanadas</span>
+                <span class="tab-count">3</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Contenedor de paneles en misma celda para hidden="until-found" -->
+          <div class="tabpanels-stack">
+            <!-- PANEL 1: PIZZAS A LA PIEDRA -->
+            <div id="panel-pizzas" role="tabpanel" aria-labelledby="tab-pizzas" class="tabpanel">
+              <div class="tabpanel-inner">
+                <!-- Acceso directo al Armador Visual de Pizza Mixta -->
+                <div class="mixta-launch-banner">
+                  <div class="mixta-launch-left">
+                    <span class="mixta-launch-icon" aria-hidden="true">
+                      <svg width="24" height="24"><use href="#icon-half-pizza"></use></svg>
+                    </span>
+                    <div class="mixta-launch-copy">
+                      <span class="mixta-launch-kicker">Nuevo · Armador visual</span>
+                      <strong>¿No te decidís por un solo gusto? Armá tu Pizza Mixta</strong>
+                      <span>Combiná dos mitades de nuestra carta y vela en vivo antes de sumar al carrito — <strong>$20.000</strong>.</span>
+                    </div>
+                  </div>
+                  <button type="button" class="btn btn-gold btn-sm" id="open-mixta-banner-btn">
+                    <svg width="17" height="17" aria-hidden="true"><use href="#icon-half-pizza"></use></svg>
+                    <span>Armar 2 mitades →</span>
+                  </button>
+                </div>
+
+                <div class="menu-grid" id="pizzas-grid">
+                  <!-- Renderizado dinámicamente desde app.js -->
+                </div>
+
+                <noscript>
+                  <div class="noscript-menu">
+                    <h3>Carta completa de Pizzas a la Piedra y Empanadas</h3>
+                    <ul>
+                      <li>Muzzarella — $14.000</li>
+                      <li>Muzza y Huevo — $16.000</li>
+                      <li>Fugazza — $16.000</li>
+                      <li>Jamón — $17.000</li>
+                      <li>Napolitana — $17.000</li>
+                      <li>Calabresa — $17.000</li>
+                      <li>Jamón y Morrón — $18.000</li>
+                      <li>Napolitana 2.0 — $18.000</li>
+                      <li>Cuatro Quesos — $20.000</li>
+                      <li>Mixtas (2 mitades a elección) — $20.000</li>
+                      <li>Docena de Empanadas (al horno o fritas) — $30.000</li>
+                      <li>Media Docena de Empanadas (al horno o fritas) — $16.000</li>
+                      <li>Empanada por Unidad (al horno o frita) — $3.000</li>
+                    </ul>
+                  </div>
+                </noscript>
+
+                <div class="cross-sell-banner">
+                  <div class="cross-sell-text">
+                    <strong>¿Sumás unas empanadas para arrancar?</strong>
+                    <span>Artesanales con repulgue a mano, fritas o al horno. Ahorrás hasta $6.000 llevando docena.</span>
+                  </div>
+                  <button type="button" class="btn btn-outline-dark btn-sm" id="switch-to-empanadas">
+                    Ver Empanadas →
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- PANEL 2: EMPANADAS -->
+            <div id="panel-empanadas" role="tabpanel" aria-labelledby="tab-empanadas" class="tabpanel" hidden="until-found">
+              <div class="tabpanel-inner">
+                <div class="empanadas-hero-strip">
+                  <div class="empanadas-strip-media">
+                    <img
+                      src="assets/empanadas-argentinas.jpg"
+                      alt="Empanadas argentinas artesanales doradas con repulgue a mano"
+                      loading="lazy"
+                      decoding="async"
+                      width="1152"
+                      height="864"
+                    >
+                  </div>
+                  <div class="empanadas-strip-body">
+                    <span class="empanada-pill">Artesanales · Repulgue a mano</span>
+                    <h3 class="empanadas-strip-title">¿Cómo las preferís hoy?</h3>
+                    <p class="empanadas-strip-desc">Elegí la cocción antes de sumarlas al pedido. Podés combinar fritas y al horno en el mismo carrito y aclarar los gustos al final.</p>
+
+                    <!-- Selector rápido Al horno o Fritas -->
+                    <div class="cooking-selector" role="radiogroup" aria-label="Tipo de cocción de las empanadas">
+                      <button
+                        type="button"
+                        role="radio"
+                        aria-checked="true"
+                        class="cooking-option"
+                        data-cooking="Al horno"
+                      >
+                        <svg width="17" height="17" aria-hidden="true"><use href="#icon-oven"></use></svg>
+                        <span>Al horno</span>
+                      </button>
+                      <button
+                        type="button"
+                        role="radio"
+                        aria-checked="false"
+                        class="cooking-option"
+                        data-cooking="Fritas"
+                      >
+                        <svg width="17" height="17" aria-hidden="true"><use href="#icon-fry"></use></svg>
+                        <span>Fritas</span>
+                      </button>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="menu-grid menu-grid--empanadas" id="empanadas-grid">
+                  <!-- Renderizado dinámicamente desde app.js -->
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. CÓMO PEDIR / ARTESANÍA A LA PIEDRA -->
+    <section id="como-pedir" class="how-section" aria-labelledby="how-heading">
+      <div class="container how-grid">
+        <div class="how-content">
+          <span class="section-eyebrow">Directo del horno a tu mesa</span>
+          <h2 id="how-heading" class="section-title">Pedir en Pizza Batz es así de fácil</h2>
+          <p class="section-lead">Sin bajar apps ni pagar comisiones extra. Elegís todo acá, elegís envío o retiro y nos llega ordenado por WhatsApp.</p>
+
+          <ol class="steps-list">
+            <li class="step-item">
+              <span class="step-num" aria-hidden="true">1</span>
+              <div>
+                <h3 class="step-title">Armá tu pedido en segundos</h3>
+                <p class="step-desc">Sumá tus pizzas favoritas, armá tu <strong>Mixta de 2 mitades</strong> o elegí empanadas al horno o fritas.</p>
+              </div>
+            </li>
+            <li class="step-item">
+              <span class="step-num" aria-hidden="true">2</span>
+              <div>
+                <h3 class="step-title">Elegí delivery o retiro y medio de pago</h3>
+                <p class="step-desc">Abrí el resumen, indicá tu dirección o si pasás por el local y mandá el mensaje listo con el total exacto.</p>
+              </div>
+            </li>
+            <li class="step-item">
+              <span class="step-num" aria-hidden="true">3</span>
+              <div>
+                <h3 class="step-title">Recibila crocante sin costo de envío</h3>
+                <p class="step-desc">Confirmamos al toque y la mandamos recién salida de la piedra a tu casa en Lomas de Zamora.</p>
+              </div>
+            </li>
+          </ol>
+
+          <div class="how-cta-row">
+            <a href="#menu" class="btn btn-primary">Empezar mi pedido</a>
+          </div>
+        </div>
+
+        <div class="how-visual">
+          <figure class="oven-frame">
+            <span class="oven-heat-pill" aria-hidden="true">
+              <svg width="15" height="15"><use href="#icon-flame"></use></svg>
+              <span>Horno a la Piedra · Hecha en el momento</span>
+            </span>
+            <img
+              src="assets/horno-piedra.jpg"
+              alt="Horno a la piedra artesanal preparando una pizza crocante con pala de madera"
+              loading="lazy"
+              decoding="async"
+              width="1152"
+              height="864"
+            >
+            <figcaption class="oven-caption">
+              <strong>Directo a la piedra</strong>
+              <span>Piso crocante, borde dorado y muzzarella bien derretida en cada porción.</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. UBICACIÓN Y CONTACTO -->
+    <section id="ubicacion" class="location-section" aria-labelledby="location-heading">
+      <div class="container">
+        <div class="section-header section-header--left">
+          <span class="section-eyebrow">Dónde estamos</span>
+          <h2 id="location-heading" class="section-title">Pasá a retirarla o pedí delivery sin cargo</h2>
+        </div>
+
+        <div class="location-grid">
+          <div class="location-card">
+            <ul class="contact-list">
+              <li class="contact-item">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg width="22" height="22"><use href="#icon-pin"></use></svg>
+                </span>
+                <div>
+                  <span class="contact-label">Dirección</span>
+                  <strong class="contact-value">Martín Rodríguez 2720</strong>
+                  <span class="contact-sub">Lomas de Zamora, Buenos Aires · Retiro en el local</span>
+                </div>
+              </li>
+
+              <li class="contact-item">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg width="22" height="22"><use href="#icon-clock"></use></svg>
+                </span>
+                <div>
+                  <span class="contact-label">Horarios de atención</span>
+                  <strong class="contact-value">Jueves a Domingos</strong>
+                  <span class="contact-sub">Desde las 20:00 hs hasta el cierre</span>
+                </div>
+              </li>
+
+              <li class="contact-item">
+                <span class="contact-icon contact-icon--green" aria-hidden="true">
+                  <svg width="22" height="22"><use href="#icon-delivery"></use></svg>
+                </span>
+                <div>
+                  <span class="contact-label">Envíos</span>
+                  <strong class="contact-value">Delivery sin cargo</strong>
+                  <span class="contact-sub">Entregas rápidas en nuestra zona de Lomas de Zamora</span>
+                </div>
+              </li>
+
+              <li class="contact-item">
+                <span class="contact-icon contact-icon--red" aria-hidden="true">
+                  <svg width="22" height="22"><use href="#icon-instagram"></use></svg>
+                </span>
+                <div>
+                  <span class="contact-label">Instagram</span>
+                  <a href="https://instagram.com/pizzabatz" target="_blank" rel="noopener noreferrer" class="contact-link">
+                    @pizzabatz
+                  </a>
+                  <span class="contact-sub">Mirá nuestras pizzas recién salidas de la piedra</span>
+                </div>
+              </li>
+            </ul>
+
+            <div class="location-actions">
+              <a href="#" class="btn btn-whatsapp btn-full js-direct-wa" target="_blank" rel="noopener noreferrer">
+                <svg width="20" height="20" aria-hidden="true"><use href="#icon-whatsapp"></use></svg>
+                <span>Escribir por WhatsApp</span>
+              </a>
+              <a href="https://instagram.com/pizzabatz" target="_blank" rel="noopener noreferrer" class="btn btn-outline-dark btn-full">
+                <svg width="18" height="18" aria-hidden="true"><use href="#icon-instagram"></use></svg>
+                <span>Seguir a @pizzabatz</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="map-card">
+            <iframe
+              title="Mapa de ubicación de Pizza Batz en Martín Rodríguez 2720, Lomas de Zamora, Buenos Aires"
+              src="https://www.google.com/maps?q=Mart%C3%ADn+Rodr%C3%ADguez+2720,+Lomas+de+Zamora,+Buenos+Aires,+Argentina&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen
+            ></iframe>
+            <div class="map-footer">
+              <span>Martín Rodríguez 2720, Lomas de Zamora</span>
+              <a
+                href="https://www.google.com/maps/search/?api=1&query=Mart%C3%ADn+Rodr%C3%ADguez+2720,+Lomas+de+Zamora,+Buenos+Aires,+Argentina"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="map-ext-link"
+              >
+                Abrir en Maps ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 7. FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-tricolor" aria-hidden="true"></div>
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#inicio" class="brand brand--footer">
+          <svg class="brand-logo" width="54" height="54" aria-hidden="true">
+            <use href="#logo-pizzabatz"></use>
+          </svg>
+          <div class="brand-text">
+            <span class="brand-name">Pizza Batz</span>
+            <span class="brand-tagline">Pizza a la Piedra · Lomas de Zamora</span>
+          </div>
+        </a>
+        <p class="footer-bio">
+          Martín Rodríguez 2720, Lomas de Zamora.<br>
+          Jueves a Domingos desde las 20:00 hs · Delivery sin cargo.
+        </p>
+      </div>
+
+      <nav class="footer-links" aria-labelledby="footer-nav-heading">
+        <p id="footer-nav-heading" class="footer-heading">Navegación</p>
+        <ul>
+          <li><a href="#menu">Menú de Pizzas y Empanadas</a></li>
+          <li><a href="#como-pedir">Cómo Pedir</a></li>
+          <li><a href="#ubicacion">Ubicación y Horarios</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer-social">
+        <p class="footer-heading">Seguinos y pedí</p>
+        <div class="social-pills">
+          <a href="https://instagram.com/pizzabatz" target="_blank" rel="noopener noreferrer" class="social-pill">
+            <svg width="18" height="18" aria-hidden="true"><use href="#icon-instagram"></use></svg>
+            <span>@pizzabatz</span>
+          </a>
+          <a href="#" class="social-pill social-pill--wa js-direct-wa" target="_blank" rel="noopener noreferrer">
+            <svg width="18" height="18" aria-hidden="true"><use href="#icon-whatsapp"></use></svg>
+            <span>WhatsApp</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>© <span id="current-year">2026</span> Pizza Batz — Pizza a la Piedra. Todos los derechos reservados.</p>
+        <p class="footer-credit">Hecho en Lomas de Zamora · Diseño web por <a href="https://emanuelbatz25-pixel.github.io/estudio-albiceleste/" target="_blank" rel="noopener noreferrer">Estudio Albiceleste</a>.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- BARRA FLOTANTE DE CARRITO (desliza con spring cuando hay productos) -->
+  <div class="floating-cart-bar" id="floating-cart-bar" aria-hidden="true" inert>
+    <button type="button" class="floating-cart-btn" id="open-cart-bar-btn" aria-label="Abrir resumen de tu pedido">
+      <span class="floating-cart-left">
+        <span class="floating-cart-count" id="bar-cart-count">0</span>
+        <span class="floating-cart-label">Ver tu pedido</span>
+      </span>
+      <span class="floating-cart-right">
+        <strong class="floating-cart-total" id="bar-cart-total">$0</strong>
+        <span class="floating-cart-arrow" aria-hidden="true">→</span>
+      </span>
+    </button>
+  </div>
+
+  <!-- BOTÓN FLOTANTE DE WHATSAPP -->
+  <a
+    href="#"
+    class="wa-fab js-direct-wa"
+    id="wa-fab"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Contactar a Pizza Batz por WhatsApp"
+  >
+    <svg width="28" height="28" aria-hidden="true"><use href="#icon-whatsapp"></use></svg>
+    <span class="wa-fab-tooltip" aria-hidden="true">¿Consultas? Escribinos</span>
+  </a>
+
+  <!-- TOAST DE CONFIRMACIÓN AL AGREGAR -->
+  <div class="toast-region" id="toast-region" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- DIALOG NATIVO: ARMADOR VISUAL DE PIZZA MIXTA (2 MITADES) -->
+  <dialog id="mixta-dialog" class="mixta-dialog" closedby="any" aria-labelledby="mixta-dialog-title">
+    <div class="mixta-sheet">
+      <header class="mixta-header">
+        <div>
+          <span class="mixta-header-eyebrow">A la piedra · 2 Mitades</span>
+          <h2 id="mixta-dialog-title" class="mixta-title">Armá tu Pizza Mixta</h2>
+        </div>
+        <form method="dialog">
+          <button type="submit" class="cart-close-btn" aria-label="Cerrar armador de pizza mixta" autofocus>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true">
+              <path d="M18 6 6 18M6 6l12 12"/>
+            </svg>
+          </button>
+        </form>
+      </header>
+
+      <div class="mixta-body">
+        <!-- Columna visual: Pizza SVG interactiva -->
+        <div class="mixta-stage">
+          <div class="mixta-pizza-frame">
+            <svg class="mixta-svg" viewBox="0 0 280 280" role="img" aria-label="Vista previa visual de tu Pizza Mixta de dos mitades">
+              <defs>
+                <radialGradient id="mixta-crust-grad" cx="50%" cy="46%" r="54%">
+                  <stop offset="0%" stop-color="#E7B365"/>
+                  <stop offset="76%" stop-color="#C98334"/>
+                  <stop offset="100%" stop-color="#8C4E19"/>
+                </radialGradient>
+                <radialGradient id="mixta-stone-glow" cx="50%" cy="50%" r="50%">
+                  <stop offset="0%" stop-color="#E68A00" stop-opacity="0.22"/>
+                  <stop offset="100%" stop-color="#1A1A1A" stop-opacity="0"/>
+                </radialGradient>
+                <clipPath id="clip-left-half">
+                  <rect x="0" y="0" width="140" height="280"/>
+                </clipPath>
+                <clipPath id="clip-right-half">
+                  <rect x="140" y="0" width="140" height="280"/>
+                </clipPath>
+              </defs>
+
+              <!-- Sombra y halo cálido sobre la piedra -->
+              <circle cx="140" cy="140" r="136" fill="url(#mixta-stone-glow)"/>
+              <circle cx="140" cy="144" r="122" fill="rgba(0,0,0,0.32)"/>
+
+              <!-- Borde crocante a la piedra -->
+              <circle cx="140" cy="140" r="122" fill="url(#mixta-crust-grad)" stroke="#6C3910" stroke-width="2"/>
+              <circle cx="140" cy="140" r="110" fill="#B52B24"/>
+
+              <!-- Burbujas tostadas del borde -->
+              <g fill="#6E350F" opacity="0.45">
+                <ellipse cx="64" cy="54" rx="7" ry="4" transform="rotate(-38 64 54)"/>
+                <ellipse cx="218" cy="60" rx="8" ry="4" transform="rotate(35 218 60)"/>
+                <ellipse cx="236" cy="186" rx="6" ry="3.5" transform="rotate(-62 236 186)"/>
+                <ellipse cx="48" cy="196" rx="7" ry="3.5" transform="rotate(52 48 196)"/>
+                <ellipse cx="145" cy="24" rx="6" ry="3"/>
+              </g>
+
+              <!-- Mitad izquierda -->
+              <g clip-path="url(#clip-left-half)">
+                <g id="mixta-left-group" class="mixta-half-inner"></g>
+              </g>
+
+              <!-- Mitad derecha -->
+              <g clip-path="url(#clip-right-half)">
+                <g id="mixta-right-group" class="mixta-half-inner"></g>
+              </g>
+
+              <!-- Línea divisoria central -->
+              <line x1="140" y1="20" x2="140" y2="260" stroke="#FAF7F2" stroke-width="2.5" stroke-dasharray="6 5" opacity="0.9"/>
+              <circle cx="140" cy="140" r="15" fill="#1A1A1A" stroke="#FFBE55" stroke-width="2"/>
+              <text x="140" y="144" text-anchor="middle" font-family="Bricolage Grotesque, sans-serif" font-weight="800" font-size="10.5" fill="#FAF7F2">½</text>
+            </svg>
+          </div>
+
+          <!-- Lectura viva de ambas mitades + botón invertir -->
+          <div class="mixta-halves-readout">
+            <div class="mixta-half-chip mixta-half-chip--left">
+              <span class="mixta-half-tag">Mitad 1</span>
+              <strong id="mixta-left-name">Muzzarella</strong>
+            </div>
+
+            <button type="button" class="mixta-swap-btn" id="mixta-swap-btn" aria-label="Invertir mitades">
+              <svg width="18" height="18" aria-hidden="true"><use href="#icon-swap"></use></svg>
+            </button>
+
+            <div class="mixta-half-chip mixta-half-chip--right">
+              <span class="mixta-half-tag">Mitad 2</span>
+              <strong id="mixta-right-name">Calabresa</strong>
+            </div>
+          </div>
+
+          <!-- Combinaciones clásicas en 1 toque -->
+          <div class="mixta-presets">
+            <span class="mixta-presets-label">Combinaciones clásicas:</span>
+            <div class="mixta-presets-row">
+              <button type="button" class="mixta-preset-btn" data-left="pizza-muzzarella" data-right="pizza-calabresa">Muzza + Calabresa</button>
+              <button type="button" class="mixta-preset-btn" data-left="pizza-napolitana" data-right="pizza-jamon-morron">Napo + Jamón y Morrón</button>
+              <button type="button" class="mixta-preset-btn" data-left="pizza-fugazza" data-right="pizza-cuatro-quesos">Fugazza + Cuatro Quesos</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Columna de selección de gustos -->
+        <div class="mixta-controls">
+          <div class="mixta-half-tabs" role="tablist" aria-label="Elegir qué mitad configurar">
+            <button type="button" class="mixta-half-tab" data-half="left" aria-selected="true">
+              <span class="mixta-step-dot">1</span>
+              <span>Elegir Mitad 1</span>
+            </button>
+            <button type="button" class="mixta-half-tab" data-half="right" aria-selected="false">
+              <span class="mixta-step-dot">2</span>
+              <span>Elegir Mitad 2</span>
+            </button>
+          </div>
+
+          <!-- Alerta inteligente si ambas mitades son iguales -->
+          <div class="mixta-same-alert" id="mixta-same-alert" hidden>
+            <p id="mixta-same-text"></p>
+            <button type="button" class="btn btn-outline-dark btn-sm" id="mixta-switch-whole-btn">
+              Llevar entera
+            </button>
+          </div>
+
+          <div class="mixta-flavor-grid" id="mixta-flavor-grid" role="group" aria-label="Sabores disponibles para la mitad elegida">
+            <!-- Renderizado dinámicamente desde app.js -->
+          </div>
+        </div>
+      </div>
+
+      <footer class="mixta-footer">
+        <div class="mixta-footer-summary">
+          <span class="mixta-footer-combo" id="mixta-summary-label">Mitad Muzzarella / Mitad Calabresa</span>
+          <strong class="mixta-footer-price">$20.000</strong>
+        </div>
+        <button type="button" class="btn btn-primary btn-lg" id="add-mixta-btn">
+          <span>Agregar Mixta — $20.000</span>
+        </button>
+      </footer>
+    </div>
+  </dialog>
+
+  <!-- MODAL / DRAWER NATIVO DE CARRITO (Modern Web Guidance: <dialog> nativo sin role/aria-modal) -->
+  <dialog id="cart-dialog" class="cart-dialog" closedby="any" aria-labelledby="cart-dialog-title">
+    <div class="cart-sheet">
+      <header class="cart-header">
+        <div>
+          <h2 id="cart-dialog-title" class="cart-title">Tu pedido</h2>
+          <p class="cart-subtitle" id="cart-subtitle">Delivery sin cargo en Lomas de Zamora</p>
+        </div>
+        <form method="dialog">
+          <button type="submit" class="cart-close-btn" aria-label="Cerrar resumen de pedido" autofocus>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true">
+              <path d="M18 6 6 18M6 6l12 12"/>
+            </svg>
+          </button>
+        </form>
+      </header>
+
+      <div class="cart-body" id="cart-body">
+        <!-- Aviso honesto de horario cuando el horno está apagado -->
+        <div class="cart-hours-notice" id="cart-hours-notice" hidden></div>
+
+        <!-- Estado vacío -->
+        <div class="cart-empty" id="cart-empty">
+          <svg class="cart-empty-emblem" width="76" height="76" aria-hidden="true">
+            <use href="#logo-pizzabatz"></use>
+          </svg>
+          <p class="cart-empty-title">Todavía no sumaste nada</p>
+          <p class="cart-empty-desc">Elegí tus pizzas a la piedra, armá una Mixta o sumá empanadas para mandar el pedido por WhatsApp.</p>
+          <button type="button" class="btn btn-primary" id="cart-browse-btn">Explorar el Menú</button>
+        </div>
+
+        <!-- Lista de productos -->
+        <ul class="cart-items-list" id="cart-items-list" hidden></ul>
+
+        <!-- Sugerencia inteligente / Cross-sell contextual -->
+        <div class="cart-cross-sell" id="cart-cross-sell" hidden></div>
+
+        <!-- Campos estructurados para pedido claro en WhatsApp -->
+        <div class="cart-extra-fields" id="cart-extra-fields" hidden>
+          <!-- Modalidad de entrega -->
+          <div class="field-group">
+            <span class="field-label">¿Cómo lo recibís?</span>
+            <div class="segmented-control" role="radiogroup" aria-label="Modalidad de entrega">
+              <button type="button" role="radio" aria-checked="true" class="segmented-btn fulfillment-btn" data-fulfillment="delivery">
+                <svg width="16" height="16" aria-hidden="true"><use href="#icon-delivery"></use></svg>
+                <span>Delivery sin cargo</span>
+              </button>
+              <button type="button" role="radio" aria-checked="false" class="segmented-btn fulfillment-btn" data-fulfillment="retiro">
+                <svg width="16" height="16" aria-hidden="true"><use href="#icon-store"></use></svg>
+                <span>Retiro en el local</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Dirección (solo Delivery) -->
+          <div class="field-group" id="address-field-group">
+            <label for="order-address" class="field-label">Dirección en Lomas de Zamora (calle, altura y timbre)</label>
+            <input
+              type="text"
+              id="order-address"
+              class="field-input"
+              placeholder="Ej: Av. Meeks 1234, timbre 2"
+              autocomplete="street-address"
+            >
+          </div>
+
+          <!-- Datos de retiro (solo Retiro) -->
+          <div class="pickup-info-box" id="pickup-info-box" hidden>
+            <div class="pickup-address-row">
+              <svg width="17" height="17" aria-hidden="true"><use href="#icon-pin"></use></svg>
+              <span>Retirás en <strong>Martín Rodríguez 2720, Lomas de Zamora</strong></span>
+            </div>
+            <div class="field-group">
+              <label for="order-pickup-name" class="field-label">¿A nombre de quién preparamos el pedido?</label>
+              <input
+                type="text"
+                id="order-pickup-name"
+                class="field-input"
+                placeholder="Ej: Emanuel"
+                autocomplete="given-name"
+              >
+            </div>
+          </div>
+
+          <!-- Medio de pago -->
+          <div class="field-group">
+            <span class="field-label">Medio de pago</span>
+            <div class="payment-pills" role="radiogroup" aria-label="Medio de pago">
+              <button type="button" role="radio" aria-checked="true" class="payment-pill payment-btn" data-payment="Efectivo">Efectivo</button>
+              <button type="button" role="radio" aria-checked="false" class="payment-pill payment-btn" data-payment="Transferencia">Transferencia</button>
+              <button type="button" role="radio" aria-checked="false" class="payment-pill payment-btn" data-payment="Mercado Pago">Mercado Pago</button>
+            </div>
+          </div>
+
+          <!-- Vuelto (solo Efectivo) -->
+          <div class="field-group" id="cash-change-group">
+            <label for="order-cash-amount" class="field-label">¿Con cuánto abonás? (opcional, para llevar vuelto)</label>
+            <input
+              type="text"
+              id="order-cash-amount"
+              class="field-input"
+              inputmode="numeric"
+              placeholder="Ej: $20.000 o justo"
+            >
+          </div>
+
+          <!-- Chips rápidos de sabores de empanadas (solo si hay empanadas en el carrito) -->
+          <div class="field-group" id="empanada-flavors-wrap" hidden>
+            <span class="field-label">Tocá para sumar gustos de empanadas a las notas:</span>
+            <div class="flavor-chips">
+              <button type="button" class="flavor-chip" data-flavor="Carne">+ Carne</button>
+              <button type="button" class="flavor-chip" data-flavor="Jamón y Queso">+ Jamón y Queso</button>
+              <button type="button" class="flavor-chip" data-flavor="Pollo">+ Pollo</button>
+              <button type="button" class="flavor-chip" data-flavor="Verdura">+ Verdura</button>
+              <button type="button" class="flavor-chip" data-flavor="Queso y Cebolla">+ Queso y Cebolla</button>
+              <button type="button" class="flavor-chip" data-flavor="Humita">+ Humita</button>
+            </div>
+          </div>
+
+          <!-- Aclaraciones -->
+          <div class="field-group">
+            <label for="order-notes" class="field-label">Aclaraciones (gustos de empanadas, sin aceitunas, timbre)</label>
+            <textarea
+              id="order-notes"
+              class="field-input field-textarea"
+              rows="2"
+              placeholder="Ej: 6 de Carne, 6 de Jamón y Queso / Sin aceitunas..."
+            ></textarea>
+          </div>
+        </div>
+      </div>
+
+      <footer class="cart-footer" id="cart-footer" hidden>
+        <div class="cart-totals">
+          <div class="cart-total-row">
+            <span id="cart-delivery-label">Delivery en Lomas</span>
+            <span class="delivery-free-tag" id="cart-delivery-tag">SIN CARGO</span>
+          </div>
+          <div class="cart-total-row cart-total-row--grand">
+            <span>Total estimado</span>
+            <strong id="cart-total-price">$0</strong>
+          </div>
+        </div>
+
+        <button type="button" class="btn btn-whatsapp btn-lg btn-full" id="send-whatsapp-btn">
+          <svg width="21" height="21" aria-hidden="true"><use href="#icon-whatsapp"></use></svg>
+          <span>Enviar pedido por WhatsApp</span>
+        </button>
+
+        <!-- Panel honesto cuando el número real de WhatsApp todavía no fue configurado -->
+        <div class="wa-fallback-panel" id="wa-fallback-panel" hidden>
+          <p><strong>¡Listo, copiamos tu pedido!</strong> Todavía falta cargar el número de WhatsApp del local en esta vista previa. Podés abrir WhatsApp con el texto listo o mandarlo por Instagram.</p>
+          <div class="wa-fallback-actions">
+            <a href="#" id="wa-fallback-open" class="btn btn-whatsapp btn-sm" target="_blank" rel="noopener noreferrer">Abrir WhatsApp</a>
+            <a href="https://instagram.com/pizzabatz" class="btn btn-outline-dark btn-sm" target="_blank" rel="noopener noreferrer">Ir a @pizzabatz</a>
+          </div>
+        </div>
+
+        <div class="cart-secondary-actions">
+          <button type="button" class="text-action-btn" id="copy-order-btn">
+            <svg width="14" height="14" aria-hidden="true"><use href="#icon-copy"></use></svg>
+            <span>Copiar detalle</span>
+          </button>
+          <button type="button" class="text-action-btn text-action-btn--danger" id="clear-cart-btn">Vaciar pedido</button>
+        </div>
+      </footer>
+    </div>
+  </dialog>
+
+  <!-- Botón discreto Volver Arriba con anillo circular de progreso (solo desktop) -->
+  <button type="button" id="pizza-scroll-top" class="pizza-scroll-top" aria-label="Volver al inicio" aria-hidden="true" tabindex="-1">
+    <svg class="pizza-scroll-ring" viewBox="0 0 46 46" aria-hidden="true">
+      <circle class="pizza-scroll-track" cx="23" cy="23" r="20"></circle>
+      <circle class="pizza-scroll-fill" id="pizza-scroll-ring-fill" cx="23" cy="23" r="20"></circle>
+    </svg>
+    <svg class="pizza-scroll-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M12 19V5M5 12l7-7 7 7"/>
+    </svg>
+  </button>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/ScrollTrigger.min.js" defer></script>
+  <script src="app.js" defer></script>
+  <script src="motion.js" defer></script>
+</body>
+</html>

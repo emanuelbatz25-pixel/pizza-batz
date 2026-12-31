@@ -1,2 +1,5 @@
-# pizza-batz
-Pizza Batz — Auténtica Pizza a la Piedra en Lomas de Zamora | Armador visual de 2 mitades y pedidos por WhatsApp
+# Pizza Batz — Auténtica Pizza a la Piedra (Lomas de Zamora)
+
+Sitio web mobile-first diseñado por **Estudio Albiceleste** con Armador Visual de Pizza Mixta (2 mitades), selector de cocción de empanadas y pedido estructurado directo a WhatsApp.
+
+Demo en vivo: https://emanuelbatz25-pixel.github.io/pizza-batz/

@@ -1,0 +1,467 @@
+/* ==========================================================================
+   Pizza Batz — Artisan Motion & Visual Polish (60 FPS GPU Only)
+   Ember Canvas · Ken Burns Hero · Warm Spotlight · Mixta Transition
+   ========================================================================== */
+
+/* Warm stone-oven reading progress line */
+.pizza-scroll-progress {
+  position: absolute;
+  inset-inline-start: 0;
+  inset-block-end: -1px;
+  inline-size: 100%;
+  block-size: 3px;
+  background: linear-gradient(90deg, #D32F2F 0%, #E68A00 50%, #2E7D32 100%);
+  transform-origin: left center;
+  transform: scaleX(var(--pizza-progress, 0));
+  pointer-events: none;
+}
+
+/* Brand emblem hover delight */
+.brand-logo {
+  transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1), filter 0.25s ease;
+}
+
+.brand:hover .brand-logo {
+  transform: rotate(-7deg) scale(1.06);
+  filter: drop-shadow(0 6px 14px rgba(211, 47, 47, 0.25));
+}
+
+/* ==========================================================================
+   Hero Cinematográfico: Ken Burns + Floating Oven Embers Canvas
+   ========================================================================== */
+.hero-img {
+  animation: hero-ken-burns 22s ease-in-out infinite alternate;
+}
+
+@keyframes hero-ken-burns {
+  0% { transform: scale(1.02) translate3d(0, 0, 0); }
+  100% { transform: scale(1.09) translate3d(-1%, -0.8%, 0); }
+}
+
+.ember-canvas {
+  position: absolute;
+  inset: 0;
+  inline-size: 100%;
+  block-size: 100%;
+  pointer-events: none;
+  z-index: 2;
+  opacity: 0.85;
+}
+
+.hero-meta-item {
+  transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@media (hover: hover) {
+  .hero-meta-item:hover {
+    transform: translateY(-2px);
+  }
+}
+
+/* ==========================================================================
+   Artisan Continuous Marquee Strip
+   ========================================================================== */
+.pizza-marquee {
+  background: #1A1A1A;
+  color: #FAF7F2;
+  border-block: 1px solid rgba(255, 190, 85, 0.28);
+  padding-block: 0.78rem;
+  overflow: hidden;
+  user-select: none;
+}
+
+.pizza-marquee-track {
+  display: flex;
+  width: max-content;
+  gap: 2.25rem;
+  font-family: var(--font-display);
+  font-size: 0.86rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  animation: pizza-marquee-slide 28s linear infinite;
+}
+
+@keyframes pizza-marquee-slide {
+  from { transform: translate3d(0, 0, 0); }
+  to { transform: translate3d(-50%, 0, 0); }
+}
+
+.pizza-marquee-group {
+  display: flex;
+  align-items: center;
+  gap: 2.25rem;
+}
+
+.pizza-marquee-dot {
+  color: #FFBE55;
+}
+
+/* ==========================================================================
+   Warm Cursor Spotlight & Card Micro-Motion (Hover-capable devices only)
+   ========================================================================== */
+.benefit-card,
+.menu-card,
+.location-card {
+  position: relative;
+  overflow: hidden;
+  transition:
+    transform 0.26s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.26s ease,
+    border-color 0.22s ease;
+}
+
+@media (hover: hover) {
+  .benefit-card::after,
+  .menu-card::after,
+  .location-card::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(
+      300px circle at var(--mx, 50%) var(--my, 50%),
+      rgba(211, 47, 47, 0.08),
+      rgba(230, 138, 0, 0.04) 40%,
+      transparent 70%
+    );
+    opacity: 0;
+    transition: opacity 0.24s ease;
+    pointer-events: none;
+  }
+
+  .menu-card--mixta::after {
+    background: radial-gradient(
+      340px circle at var(--mx, 50%) var(--my, 50%),
+      rgba(255, 190, 85, 0.14),
+      transparent 70%
+    );
+  }
+
+  .benefit-card:hover::after,
+  .menu-card:hover::after,
+  .location-card:hover::after {
+    opacity: 1;
+  }
+
+  .benefit-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 16px 36px rgba(26, 26, 26, 0.11);
+  }
+
+  .benefit-card:hover .benefit-icon {
+    transform: scale(1.1) rotate(-5deg);
+  }
+
+  .menu-card:hover {
+    transform: translateY(-4px);
+    border-color: rgba(211, 47, 47, 0.4);
+    box-shadow: 0 18px 38px rgba(26, 26, 26, 0.11);
+  }
+
+  .menu-card--mixta:hover {
+    border-color: rgba(255, 190, 85, 0.65);
+  }
+
+  .step-item:hover {
+    transform: translateX(5px);
+  }
+
+  .step-item:hover .step-num {
+    transform: scale(1.12) rotate(-4deg);
+  }
+
+  .empanadas-hero-strip:hover .empanadas-strip-media img,
+  .oven-frame:hover img {
+    transform: scale(1.05);
+  }
+
+  .map-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 20px 44px rgba(26, 26, 26, 0.14);
+  }
+}
+
+.benefit-icon,
+.step-num {
+  transition: transform 0.28s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.step-item {
+  transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.empanadas-strip-media img,
+.oven-frame img {
+  transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.map-card {
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.28s ease;
+}
+
+/* Just-added confirmation pulse on menu card */
+@media (prefers-reduced-motion: no-preference) {
+  .menu-card.just-added {
+    animation: card-added-ring 0.42s ease;
+  }
+}
+
+@keyframes card-added-ring {
+  0% { box-shadow: 0 0 0 0 rgba(46, 125, 50, 0.42); }
+  70% { box-shadow: 0 0 0 10px rgba(46, 125, 50, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(46, 125, 50, 0); }
+}
+
+/* Mixta SVG half micro-transition (GPU transform + opacity) */
+.mixta-half-inner {
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+.mixta-half-inner.is-updating {
+  animation: mixta-half-pop 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@keyframes mixta-half-pop {
+  0% { opacity: 0.45; transform: scale(0.95); }
+  100% { opacity: 1; transform: scale(1); }
+}
+
+/* ==========================================================================
+   10/10 Interactive Polish: Mobile Nav, Sliding Pills, Floating Cart, Toast & Scroll-Top
+   ========================================================================== */
+
+/* 1. Animated Mobile Nav (grid-template-rows + staggered links) */
+.mobile-nav {
+  display: grid;
+  grid-template-rows: 0fr;
+  opacity: 0;
+  border-top-color: transparent;
+  transition: grid-template-rows 0.3s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.22s ease, border-top-color 0.2s ease;
+}
+
+.mobile-nav.is-open {
+  grid-template-rows: 1fr;
+  opacity: 1;
+  border-top-color: var(--border);
+}
+
+.mobile-nav-inner {
+  overflow: hidden;
+  min-height: 0;
+  padding-block: 0;
+  transition: padding-block 0.26s ease;
+}
+
+.mobile-nav.is-open .mobile-nav-inner {
+  padding-block: 0.75rem 1.15rem;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .mobile-nav.is-open .mobile-nav-link {
+    animation: pizza-nav-item 0.26s cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+  .mobile-nav.is-open .mobile-nav-link:nth-child(1) { animation-delay: 30ms; }
+  .mobile-nav.is-open .mobile-nav-link:nth-child(2) { animation-delay: 65ms; }
+  .mobile-nav.is-open .mobile-nav-link:nth-child(3) { animation-delay: 100ms; }
+  .mobile-nav.is-open .mobile-nav-link:nth-child(4) { animation-delay: 135ms; }
+}
+
+@keyframes pizza-nav-item {
+  from { opacity: 0; transform: translate3d(-8px, 0, 0); }
+  to { opacity: 1; transform: translate3d(0, 0, 0); }
+}
+
+/* 2. Desktop Navbar ScrollSpy Active Underline */
+.main-nav .nav-link {
+  position: relative;
+}
+
+.main-nav .nav-link::after {
+  content: "";
+  position: absolute;
+  inset-inline: 0.35rem;
+  inset-block-end: -2px;
+  height: 2.5px;
+  border-radius: 99px;
+  background: var(--tomato);
+  transform: scaleX(0);
+  transform-origin: center;
+  transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.main-nav .nav-link:hover::after,
+.main-nav .nav-link.is-active::after {
+  transform: scaleX(1);
+}
+
+.main-nav .nav-link.is-active {
+  color: var(--tomato);
+}
+
+/* 3. Spring Floating Cart Bar (no abrupt hidden toggle) */
+.floating-cart-bar {
+  opacity: 0;
+  transform: translate3d(0, 125%, 0) scale(0.96);
+  transition: transform 0.34s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.22s ease;
+}
+
+.floating-cart-bar.is-visible {
+  opacity: 1;
+  transform: translate3d(0, 0, 0) scale(1);
+}
+
+/* 4. Smooth Toast Exit + Qty Stepper Pop-In + Mixta Swap 180 Spin */
+.toast.is-leaving {
+  opacity: 0;
+  transform: translate3d(0, 10px, 0) scale(0.96);
+  transition: opacity 0.22s ease, transform 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .menu-card .qty-stepper {
+    animation: pizza-stepper-pop 0.24s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+  }
+  .mixta-swap-btn.is-spinning svg {
+    animation: pizza-swap-spin 0.38s cubic-bezier(0.34, 1.56, 0.64, 1);
+  }
+}
+
+@keyframes pizza-stepper-pop {
+  from { opacity: 0; transform: scale(0.88); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+@keyframes pizza-swap-spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(180deg); }
+}
+
+/* 5. Universal Sliding GPU Pill Indicator for Tabs & Segmented Controls */
+.has-sliding-pill {
+  position: relative;
+}
+
+.sliding-pill {
+  position: absolute;
+  inset-block: 4px;
+  inset-inline-start: 0;
+  z-index: 0;
+  border-radius: 999px;
+  pointer-events: none;
+  transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1), inline-size 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.tablist.has-sliding-pill .sliding-pill {
+  background: var(--charcoal);
+  box-shadow: 0 8px 18px rgba(26, 26, 26, 0.22);
+}
+
+.cooking-selector.has-sliding-pill .sliding-pill {
+  border-radius: var(--radius-sm);
+  background: var(--charcoal);
+}
+
+.mixta-half-tabs.has-sliding-pill .sliding-pill,
+.segmented-control.has-sliding-pill .sliding-pill {
+  border-radius: var(--radius-sm);
+  background: var(--charcoal);
+}
+
+.has-sliding-pill > button {
+  position: relative;
+  z-index: 1;
+}
+
+.tablist.has-sliding-pill > .tab-btn[aria-selected="true"],
+.cooking-selector.has-sliding-pill > .cooking-option[aria-checked="true"],
+.mixta-half-tabs.has-sliding-pill > .mixta-half-tab[aria-selected="true"],
+.segmented-control.has-sliding-pill > .seg-btn[aria-checked="true"] {
+  background: transparent;
+  box-shadow: none;
+}
+
+/* 6. Desktop Circular Scroll-to-Top Ring (Oven Charcoal + Ember Gold) */
+.pizza-scroll-top {
+  display: none;
+}
+
+@media (min-width: 900px) {
+  .pizza-scroll-top {
+    position: fixed;
+    inset-inline-end: 1.5rem;
+    inset-block-end: 5.5rem;
+    z-index: 88;
+    width: 48px;
+    height: 48px;
+    padding: 0;
+    border: 0;
+    border-radius: 50%;
+    background: rgba(26, 22, 20, 0.92);
+    color: #FAF7F2;
+    display: grid;
+    place-items: center;
+    cursor: pointer;
+    box-shadow: 0 12px 28px rgba(26, 22, 20, 0.34);
+    backdrop-filter: blur(8px);
+    opacity: 0;
+    transform: translate3d(0, 14px, 0) scale(0.9);
+    pointer-events: none;
+    transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.22s ease, color 0.2s ease;
+  }
+
+  .pizza-scroll-top.is-visible {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+    pointer-events: auto;
+  }
+
+  .pizza-scroll-top.is-visible:hover {
+    transform: translate3d(0, -3px, 0) scale(1.05);
+    color: #F4B858;
+  }
+
+  .pizza-scroll-ring {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    transform: rotate(-90deg);
+  }
+
+  .pizza-scroll-track {
+    fill: none;
+    stroke: rgba(250, 247, 242, 0.16);
+    stroke-width: 2.5;
+  }
+
+  .pizza-scroll-fill {
+    fill: none;
+    stroke: #F4B858;
+    stroke-width: 2.5;
+    stroke-linecap: round;
+    stroke-dasharray: 125.66;
+    stroke-dashoffset: 125.66;
+  }
+
+  .pizza-scroll-arrow {
+    position: relative;
+    z-index: 1;
+  }
+}
+
+/* Selective reduced motion (preserves essential interactive transitions) */
+@media (prefers-reduced-motion: reduce) {
+  .hero-img,
+  .pizza-marquee-track,
+  .mixta-half-inner.is-updating {
+    animation: none;
+  }
+  .sliding-pill,
+  .mobile-nav,
+  .floating-cart-bar,
+  .pizza-scroll-top {
+    transition: none;
+  }
+}
